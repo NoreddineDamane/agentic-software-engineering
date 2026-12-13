@@ -10,6 +10,7 @@ This portfolio explores the trade-offs between coding speed, software quality, m
 
 | Article | Language | Type |
 |---|---|---|
+| [Traditional Development, Vibe Coding and Spec-Driven Development: What Are the Trade-offs?](articles/en/traditional-vibe-coding-sdd.md) | EN | Literature synthesis |
 | [Du développement traditionnel au Vibe Coding, puis au Spec-Driven Development](articles/fr/traditional-vibe-coding-sdd.md) | FR | Literature synthesis |
 
 [Original LinkedIn publication](https://www.linkedin.com/feed/update/urn:li:ugcPost:7537502372009324546/)
@@ -27,4 +28,4 @@ This is a personal professional portfolio, not a peer-reviewed research publicat
 
 ## Français
 
-Portfolio personnel consacré au développement logiciel agentique, à l'architecture SI et à l'analyse critique des travaux scientifiques. Les articles sont actuellement disponibles en français ; des versions anglaises pourront être ajoutées.
+Portfolio personnel consacré au développement logiciel agentique, à l'architecture SI et à l'analyse critique des travaux scientifiques. L'article est disponible en français et en anglais.
