@@ -8,6 +8,10 @@ This portfolio explores the trade-offs between coding speed, software quality, m
 
 ## Articles / Publications
 
+**Résumé (FR)** — L’article compare trois approches du développement logiciel. Le développement traditionnel donne une maîtrise directe de l’implémentation, le vibe coding facilite le prototypage et le Spec-Driven Development (SDD) s’appuie sur des spécifications pour guider les agents IA. La synthèse examine les compromis entre rapidité, qualité et maintenabilité. Elle souligne qu’une comparaison expérimentale directe des trois approches reste nécessaire pour évaluer leurs effets sur la productivité.
+
+**Summary (EN)** — The article compares three approaches to software development. Traditional development gives developers direct control over implementation, vibe coding helps them prototype quickly, and Spec-Driven Development (SDD) uses specifications to guide AI agents. The review examines trade-offs between speed, quality and maintainability. It highlights the need for a direct experimental comparison to assess how the three approaches affect productivity.
+
 | Article | Language | Type |
 |---|---|---|
 | [Traditional Development, Vibe Coding and Spec-Driven Development: What Are the Trade-offs?](articles/en/traditional-vibe-coding-sdd.md) | EN | Literature synthesis |
