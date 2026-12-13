@@ -1,0 +1,30 @@
+# Agentic Software Engineering
+
+**Noreddine DAMANE — Information Systems Architect**
+
+Independent technical writing and literature reviews on AI-assisted software engineering, software architecture and spec-driven development (SDD).
+
+This portfolio explores the trade-offs between coding speed, software quality, maintainability, requirements traceability and human oversight. It distinguishes published evidence from hypotheses and proposed experiments.
+
+## Articles / Publications
+
+| Article | Language | Type |
+|---|---|---|
+| [Du développement traditionnel au Vibe Coding, puis au Spec-Driven Development](articles/fr/traditional-vibe-coding-sdd.md) | FR | Literature synthesis |
+
+[Original LinkedIn publication](https://www.linkedin.com/feed/update/urn:li:ugcPost:7537502372009324546/)
+
+![Three approaches to software development](assets/three-development-approaches.png)
+
+## Research resources
+
+- [Bibliography](bibliography/README.md): links to the original studies and their publication status.
+- [Experiments roadmap](experiments/README.md): proposed comparative experiments; no results yet.
+
+## Scope and scientific integrity
+
+This is a personal professional portfolio, not a peer-reviewed research publication or a statement on behalf of an employer. Literature reviews describe the selected evidence and its limitations; they do not establish that one development approach is universally superior. Third-party papers are linked rather than redistributed.
+
+## Français
+
+Portfolio personnel consacré au développement logiciel agentique, à l'architecture SI et à l'analyse critique des travaux scientifiques. Les articles sont actuellement disponibles en français ; des versions anglaises pourront être ajoutées.
